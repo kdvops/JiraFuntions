@@ -9,9 +9,9 @@ module.exports = async function (context, req) {
     const branchName = `feature/${key}-${summary.toLowerCase().replace(/ /g, "-")}`;
 
     // Azure DevOps settings
-    const organization = "tu-org";
-    const project = "tu-project";
-    const repoId = "tu-repo-id";
+    const organization = "AlcalaSoftRD";
+    const project = "DevOps";
+    const repoId = "JiraFuntions";
 
     const pat = process.env.AZURE_PAT;
     const auth = Buffer.from(`:${pat}`).toString("base64");
